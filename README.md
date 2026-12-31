@@ -3,7 +3,7 @@
 **Lee Jia Wei** | Windows Digital Forensics Investigation
 
 *Project was done in a private lab. No company or customer data is shown.*
-
+---
 ## Windows Digital Forensics Investigation
 
 ### Summary
